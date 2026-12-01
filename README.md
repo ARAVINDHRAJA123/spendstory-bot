@@ -5,7 +5,7 @@
 [![CI](https://img.shields.io/github/actions/workflow/status/ARAVINDHRAJA123/spendstory-bot/ci.yml?style=for-the-badge&logo=githubactions&logoColor=white&label=CI)](https://github.com/ARAVINDHRAJA123/spendstory-bot/actions)
 [![Zero install](https://img.shields.io/badge/User_setup-Zero-10b981?style=for-the-badge&logo=telegram&logoColor=white)](#why)
 
-The ultimate zero-friction distribution for [SpendStory](https://github.com/ARAVINDHRAJA123/spendstory):
+The ultimate zero-friction distribution for [SpendPattern (SpendStory)](https://spendpattern-616665622891.asia-south1.run.app):
 no app, no browser tab, no PWA install — just send a PDF to a Telegram chat.
 
 ## Why
@@ -31,7 +31,7 @@ Bot:  📄 HDFC statement analysed
         • Other Expense: ₹1,44,129
 
       ⚠️ 1 unusually large payment(s):
-        • Mraravindhraja R: −₹86,000 (2026-04-01)
+        • Rent Transfer: −₹86,000 (2026-04-01)
 
       Your statement was analysed in memory and has already
       been deleted — nothing is stored.
@@ -65,4 +65,4 @@ dependency needed here at all)
 ---
 
 Built by [Aravindhraja R](https://github.com/ARAVINDHRAJA123) · analyses via
-[SpendStory](https://github.com/ARAVINDHRAJA123/spendstory)
+[SpendPattern](https://spendpattern-616665622891.asia-south1.run.app)

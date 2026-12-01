@@ -7,7 +7,7 @@ import os
 import httpx
 
 SPENDSTORY_URL = os.environ.get(
-    "SPENDSTORY_URL", "https://spendstory-616665622891.asia-south1.run.app"
+    "SPENDSTORY_URL", "https://spendpattern-616665622891.asia-south1.run.app"
 )
 
 

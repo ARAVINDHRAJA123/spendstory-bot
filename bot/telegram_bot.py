@@ -32,7 +32,7 @@ async def start(update: Update, context: ContextTypes.DEFAULT_TYPE) -> None:
     await update.message.reply_text(
         "👋 Send me a bank statement PDF and I'll analyse it — spending, "
         "categories, unusual payments. Nothing is stored; it's the same "
-        "privacy-first engine as spendstory-616665622891.asia-south1.run.app."
+        "privacy-first engine as spendpattern-616665622891.asia-south1.run.app."
     )
 
 
